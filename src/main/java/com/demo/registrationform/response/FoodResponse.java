@@ -1,0 +1,16 @@
+package com.demo.registrationform.response;
+
+import lombok.Builder;
+import lombok.Data;
+
+@Data
+@Builder
+public class FoodResponse {
+	private int id;
+	private String name;
+	private String description;
+	private String imageurl;
+	private double price;
+	private String category;
+
+}
