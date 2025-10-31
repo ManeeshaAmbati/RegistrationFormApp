@@ -1,7 +1,36 @@
+HELP.md
+
+### Java ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+/build/
+
 ### VS Code ###
 .vscode/
 
-# === Include full React app under src/main/app ===
+# === Include React app inside Spring Boot ===
 !src/
 !src/main/
 !src/main/app/
@@ -12,3 +41,7 @@
 !src/main/app/public/**
 !src/main/app/package.json
 !src/main/app/package-lock.json
+!src/main/app/yarn.lock
+
+# Ignore node_modules (too large)
+src/main/app/node_modules/

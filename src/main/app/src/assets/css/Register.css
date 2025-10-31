@@ -1,0 +1,66 @@
+.register-page {
+  height: 100vh; 
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;        
+  background: url('../../assets/images/backgroundlogin') no-repeat center center fixed;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.register-container {
+	width: 100%;
+  max-width: 400px;
+  
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.register-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form label {
+  margin: 8px 0 4px;
+  font-weight: bold;
+  color: #444;
+}
+
+.register-form input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.register-form input:focus {
+  border-color: #4cafef;
+  outline: none;
+  box-shadow: 0 0 4px rgba(76, 175, 239, 0.4);
+}
+
+.register-btn {
+  padding: 10px;
+  background-color: #4cafef;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  background-color: #399cd8;
+}

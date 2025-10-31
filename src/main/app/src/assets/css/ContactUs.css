@@ -1,0 +1,21 @@
+/* .contact-form {
+    background-color: #f8f9fa;
+    border-radius: 20px;
+}
+
+.custom-input {
+    border-radius: 10px;
+    padding: 12px;
+    border: 2px solid #e9ecef;
+} */
+
+.contact-form {
+  max-width: 600px;         /* restricts width */
+  margin: 0 auto;           /* centers it */
+  border: 1px solid #e0e0e0; /* light border */
+  border-radius: 12px;      /* rounded corners */
+  background-color: #fff;   /* ensure white card background */
+}
+.custom-input {
+  border-radius: 8px;       /* rounded inputs */
+}
