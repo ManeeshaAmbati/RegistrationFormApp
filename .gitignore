@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# ✅ Ensure UI folder is included
+!src/
+!src/main/
+!src/main/app/
+!src/main/app/src/
+!src/main/app/src/**
